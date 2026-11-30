@@ -119,16 +119,16 @@
 }
 
 .lm-hero-aside {
+  width: 125%;
   min-width: 0;
   text-align: center;
 }
 
 .lm-hero-aside img {
   display: block;
-  width: 108%;
-  max-width: none;
+  width: 100%;
   height: auto;
-  mask-image: radial-gradient(ellipse closest-side, #000 73%, transparent 100%);
+  mask-image: radial-gradient(ellipse closest-side, #000 84%, transparent 100%);
 }
 
 .lm-aside-caption {
@@ -162,6 +162,10 @@
   .lm-home .lm-hero .container {
     width: calc(100% - 48px);
   }
+
+  .lm-hero-aside {
+    width: calc(100% + 16px);
+  }
 }
 
 @media (max-width: 700px) {
@@ -180,8 +184,12 @@
     font-size: clamp(2.35rem, 9vw, 3.55rem);
   }
 
+  .lm-hero-aside {
+    width: 100%;
+  }
+
   .lm-hero-aside img {
-    width: min(100%, 530px);
+    width: min(100%, 600px);
     margin-inline: auto;
   }
 
