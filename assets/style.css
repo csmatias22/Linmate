@@ -222,34 +222,3 @@ input:focus-visible,button:focus-visible,select:focus-visible,textarea:focus-vis
     text-align: center;
   }
 }
-
-/* Yhteystietosivun yhteyshenkilön kuva */
-html:has(link[rel="canonical"][href$="/yhteystiedot.html"])
-  .contact-details > .contact-link:nth-of-type(3) {
-  display: grid;
-  grid-template-columns: max-content clamp(88px, 23vw, 144px);
-  grid-template-rows: 1fr 1fr;
-  column-gap: clamp(14px, 3vw, 24px);
-  row-gap: 4px;
-}
-
-html:has(link[rel="canonical"][href$="/yhteystiedot.html"])
-  .contact-details > .contact-link:nth-of-type(3)::before {
-  content: "";
-  grid-area: 1 / 2 / 3 / 3;
-  aspect-ratio: 1;
-  border-radius: 16px;
-  background: #e4ece5 url("matias-linna.webp") center / cover no-repeat;
-}
-
-html:has(link[rel="canonical"][href$="/yhteystiedot.html"])
-  .contact-details > .contact-link:nth-of-type(3) > small {
-  grid-area: 1 / 1;
-  align-self: end;
-}
-
-html:has(link[rel="canonical"][href$="/yhteystiedot.html"])
-  .contact-details > .contact-link:nth-of-type(3) > strong {
-  grid-area: 2 / 1;
-  align-self: start;
-}
