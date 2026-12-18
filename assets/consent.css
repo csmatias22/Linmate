@@ -1,0 +1,16 @@
+#linmate-consent{position:fixed;z-index:10000;bottom:24px;left:24px;width:min(580px,calc(100% - 48px));max-height:calc(100dvh - 48px);overflow:auto;background:#fff;color:#173f34;border:1px solid #d6e0d9;border-radius:16px;box-shadow:0 12px 40px #173f3433;padding:22px;box-sizing:border-box;font:inherit}
+#linmate-consent[hidden],#linmate-consent [hidden]{display:none!important}
+#linmate-consent .lc-heading{font-size:1.3rem;font-weight:700;margin-bottom:8px}
+#linmate-consent p{font-size:.92rem;line-height:1.5;margin:0 0 12px;color:#243f36}
+#linmate-consent a{text-decoration:underline;color:inherit}
+#linmate-consent .lc-options label{display:flex;align-items:center;gap:8px;margin:12px 0;font-size:.95rem}
+#linmate-consent input{accent-color:#173f34;width:18px;height:18px;flex-shrink:0}
+#linmate-consent .lc-actions{display:flex;gap:8px;flex-wrap:wrap}
+#linmate-consent button,.lc-reopen{font:inherit;cursor:pointer;min-height:44px}
+#linmate-consent button{border:1px solid #173f34;border-radius:8px;padding:9px 13px;font-weight:600;flex:1 1 auto}
+#linmate-consent .lc-primary{background:#173f34;color:#fff}
+#linmate-consent .lc-secondary{background:#fff;color:#173f34}
+#linmate-consent button:focus-visible,#linmate-consent a:focus-visible,.lc-reopen:focus-visible{outline:3px solid #9fc2ad;outline-offset:3px}
+.lc-reopen{background:transparent;color:inherit;border:0;text-decoration:underline;padding:4px 0}
+#linmate-consent .lc-status{margin:12px 0 0}
+@media(max-width:700px){#linmate-consent{left:10px;bottom:85px;width:calc(100% - 20px);max-height:calc(100dvh - 105px);padding:16px;border-radius:12px}#linmate-consent .lc-actions button{flex:1 1 44%}}
