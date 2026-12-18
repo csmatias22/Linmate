@@ -33,7 +33,7 @@ document.querySelectorAll('input[type="file"][data-max-mb]').forEach(input=>inpu
 document.querySelectorAll('form[action^="https://api.web3forms.com/submit"]').forEach(form=>{form.addEventListener('submit',e=>{const input=form.querySelector('input[name="puhelin"]');if(input){const clean=input.value.trim();if(!/^[+\d][\d\s()\-]{4,24}$/.test(clean)){e.preventDefault();input.setCustomValidity('Tarkista puhelinnumero.');input.reportValidity();return;}input.setCustomValidity('')} // Let native form submission continue.
   })});
 document.querySelectorAll('input[name="puhelin"]').forEach(i=>i.addEventListener('input',()=>i.setCustomValidity('')));
-// Add GA4 only after implementing actual consent management; see KAYTTOONOTTO.md.
+// Optional measurement is initialized by consent.js; see SEURANTA-LUONNOS.md.
 
 // Service menu closes on outside click and when choosing a page.
 document.addEventListener('click',ev=>{document.querySelectorAll('.services-menu[open]').forEach(details=>{if(!details.contains(ev.target))details.open=false})});
