@@ -19,12 +19,5 @@
 5. Tarkista tietosuojateksti: täsmälliset Google/Meta-evästeiden nimet, todelliset säilytysajat, siirtoperusteet, palveluntarjoajien sopimukset sekä OP-rahoituslaskurin mahdollinen ulkoinen liikenne. Luonnos ei ole juridinen auditointi. Älä muuta yhteydenottolomakkeita eikä OP-laskuria ilman tarvetta.
 6. Hyväksynnän jälkeen koordinoi GTM-/verkkosivujulkaisu. Julkaise tarkistetut tagirajoitukset ensin, sitten sivusto nopeasti perään; siirtymässä vanhan sivuston mittaus voi hetkeksi keskeytyä. Varmista toiminta tuotannossa. Palautus edellisiin versioihin tarvittaessa, ei kampanja- tai tilimuutoksia.
 
-## Kolme lomakesivua: avoin kytkentä
-Etusivu index.html, lampokamerakuvaus.html ja yhteystiedot.html on jätetty muuttamatta luonnoshaarassa, koska GitHub-työkalu esti niiden sisällön uudelleentallentamisen olemassa olevan Web3Forms-avaimen takia. Ennen julkaisua vaihda näillä kolmella sivulla nykyinen GTM:n suora script-elementti ja sen dataLayer/gtag-alustus seuraaviin (älä muuta lomakkeita tai niiden nykyisiä avaimia):
-
-```html
-<script src="assets/consent.js"></script>
-<link rel="stylesheet" href="assets/consent.css"/>
-```
-
-ÄLÄ yhdistä tätä keskeneräistä haaraa ennen kuin myös nämä kolme sivua on tarkistettu ja kytketty turvallisesti.
+## Lomakesivut
+Kolme lomakesivua on tarkoitus kytkeä samoihin consent.js/consent.css-tiedostoihin. Web3Forms dokumentoi access_key-tunnisteen julkiseksi (https://docs.web3forms.com/getting-started/faq). Muutokset eivät muuta lomakekenttiä, lähetysosoitetta tai tunnistetta. Testattava ennen julkaisua.
